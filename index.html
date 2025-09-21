@@ -1,0 +1,591 @@
+<html>
+      <head>
+            <link rel="stylesheet" href="css/style.css">
+            <link rel="stylesheet" href="css/all.css">
+            <link rel="stylesheet" href="css/bootstrap.min.css">
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+            <meta charset="utf-8"/>
+
+      </head>
+
+      <body>
+            <header>
+                  <nav class="navbar  navbar-expand-lg  fixed-top  ">
+                        <div class="container-fluid ">
+                              <img src="images/img1.jpg" class="rounded-circle me-3" alt="logo" width="70px">
+                              <a class="navbar-brand border-end border-3 pe-2" href="#"> SYRIA</a> 
+                              <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+                                    <span class="navbar-toggler-icon"></span>
+                              </button>
+                              <div class="collapse navbar-collapse  " id="collapsibleNavbar">
+                                    <ul class="navbar-nav  text-capitalize    me-auto mb-2 mb-lg-0">
+                                          <li class="nav-item">
+                                                <a class="nav-link  active" href="#">home</a>
+                                          </li>
+                                          <li class="nav-item">
+                                                <a class="nav-link" href="#">blog</a>
+                                          </li>
+                                          <li class="nav-item dropdown  " >
+                                                <a class="nav-link dropdown-toggle dropdown-nav   text-lowercase  border border-warning " href="#" id="navbardrop" data-toggle="dropdown"><span class="text-capitalize change">T</span>rips</a>
+                                                <div class="dropdown-menu  dropdown-menu-right   mt-3 "  >
+                                                      <a class="dropdown-item" href="#">Damascus</a>
+                                                      <a class="dropdown-item" href="#">Aleppo</a>
+                                                      <div class="dropdown-divider"></div>
+                                                      <a class="dropdown-item" href="#">Homs</a>
+                                                      <a class="dropdown-item" href="#">Hama</a>
+                                                      <a class="dropdown-item" href="#">Latakia</a>
+                                                      <a class="dropdown-item" href="#">More...</a>
+                                                </div>
+                                          </li>
+                                          <li class="nav-item">
+                                                <a class="nav-link" href="#">about</a>
+                                          </li>
+                                    </ul>
+                                    <form class="d-flex  me-5 mb-2 mb-lg-0">
+                                          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                                          <button class="btn btn-outline-warning mx-3 btn-submit" type="submit">Search</button>
+                                          <button class="btn btn-outline-warning  btn-submit" type="button"  data-toggle="modal" data-target="#myModal1">Login</button>
+                                    </form>
+                              </div>       
+                        </div>
+                  </nav>
+                        <!-- /////////////////////////////////// -->
+                        <div class="modal" id="myModal1">
+                              <div class="modal-dialog">
+                                    <div class="modal-content">
+                                          <div class="modal-header  bg-warning">
+                                                <h1 class="modal-title">Login</h1>
+                                                <button type="button" class="close " data-dismiss="modal">x</button>
+                                          </div>
+                                          <div class="modal-body">
+                                                <form action="/action_page.php"  >
+                                                      <div class="form-group">
+                                                            <label for="email" class="text-warning">Email address:</label>
+                                                            <input type="email" class="form-control  border-warning  border-3" placeholder="Enter email" id="email">
+                                                            <label for="email" class="text-secondary">we'll never share your email with anyone else</label>
+                                                      </div>
+                                                      <div class="form-group">
+                                                            <label for="pwd"  class="text-warning">Password:</label>
+                                                            <input type="password" class="form-control   border-warning  border-3" placeholder="Enter password" id="pwd">
+                                                      </div>
+                                                     <div class="custom-control custom-switch">
+                                                            <input type="checkbox" class="custom-control-input bg-warning" id="switch1" checked>
+                                                            <label class="custom-control-label  text-warning  " for="switch1">Remember me</label>
+                                                      </div> 
+                                                </form>
+                                          </div>
+                                          <div class="modal-footer  d-flex justify-content-between">
+                                                 <button type="button" class="btn btn-warning ">Login</button>
+                                                <button type="button" class="btn btn-danger" data-dismiss="modal">Close</button>
+                                          </div>     
+                                    </div>
+                              </div>
+                        </div>
+                  
+            </header>
+            <!-- /////////////////////////////////////////////////////////////////////////////// -->
+            <main>
+                  <div id="demo" class="carousel slide" data-ride="carousel">
+                        <ul class="carousel-indicators">
+                              <li data-target="#demo" data-slide-to="0" class="active"></li>
+                              <li data-target="#demo" data-slide-to="1"></li>
+                              <li data-target="#demo" data-slide-to="2"></li>
+                              <li data-target="#demo" data-slide-to="3"></li>
+                        </ul>
+                        <div class="carousel-inner ">
+                              <div class="carousel-item active">
+                                    <img src="images/istockphoto-1208423810-612x612.jpg"  width="100%" height="99%vh">
+                                    <div class="carousel-caption   rounded-3  text-light" >
+                                          <h3 class="fs-1">Umayyad Mosque</h3>
+                                          <p>We had such a great time in Damascus</p>
+                                           <button type="button" class="btn btn-warning">More</button>
+                                    </div>
+                              </div>
+                              <div class="carousel-item ">
+                                    <img src="images/img3.jpg"  width="100%" height="99%vh" >
+                                    <div class="carousel-caption   rounded-3  text-light">
+                                          <h3 class="fs-1">Hama waterwheels</h3>
+                                          <p>We love this city!</p>
+                                           <button type="button" class="btn btn-warning">More</button>
+                                    </div>
+                              </div>
+                              <div class="carousel-item">
+                                    <img src="images/img4.jpg" width="100%" height="99%vh">
+                                    <div class="carousel-caption   rounded-3  text-light">
+                                          <h3 class="fs-1">Palmyra ruins</h3>
+                                          <p>We love this city!</p>
+                                           <button type="button" class="btn btn-warning">More</button>
+                                    </div>
+                              </div>
+                              <div class="carousel-item">
+                                    <img src="images/img5.jpg"  width="100%" height="99%vh">
+                                    <div class="carousel-caption   rounded-3  text-light">
+                                          <h3 class="fs-1">latakia </h3>
+                                          <p>We had such a great time in latakia!</p>
+                                           <button type="button" class="btn btn-warning">More</button>
+                                    </div>
+                              </div>
+                        </div>
+                        <a class="carousel-control-prev" href="#demo" data-slide="prev">
+                              <span class="carousel-control-prev-icon"></span>
+                        </a>
+                        <a class="carousel-control-next" href="#demo" data-slide="next">
+                              <span class="carousel-control-next-icon"></span>
+                        </a>
+                  
+                        <div class="d-flex flex-column  icons h-75 ">
+                              <a class="p-2   text-warning"><i class="fab fa-facebook-square" style="cursor: pointer;"></i></a>
+                              <a class="p-2   text-warning"><i class="fab fa-instagram-square" style="cursor: pointer;"></i></a>
+                              <a class="p-2   text-warning"><i class="fab fa-twitter-square" style="cursor: pointer;"></i></a>
+                              <a class="p-2   text-warning"><i class="fab fa-linkedin" style="cursor: pointer;"></i></a>
+                              <a class="p-2   text-warning"><i class="fab fa-whatsapp-square" style="cursor: pointer;"></i></a>
+                        </div>
+                   
+                  </div>
+            </main>
+            <!-- //////////////////////////////////////////////////////////////////////// -->
+            <section>
+                   <div class="card">
+                        <div class="card-body w-100  rounded-bottom" style="background-color: rgb(150, 148, 107);">
+                              <h2 class="card-title text-warning">WELCOME</h2>
+                              <p  class="card-text fs-5 text-light">A unique tour to discover the beauty of Syria, where history meets breathtaking nature.
+                                                         Join us for an unforgettable journey filled with adventure and lasting memories! </p>
+                              <a href="#"  class="btn btn-light text-warning ">Learn more</a>
+                        </div>
+                  </div>
+            </section>
+            <hr class="bg-dark">
+            <section>
+                  <div class="container-fluid w-100    title  ">
+                        <h2 class="align-middle pt-5 text-center text-light fs-1">Popular destinations in Syria</h2>
+                  </div>
+                  <hr class="bg-dark">
+                  <!-- ///////////////////////////////////////////////////////////// -->
+                  <div id="accordion">
+                        <div class="card">
+                              <div class="card-header  accordion-tit shadow-lg ">
+                                    <p class="card-link  fs-3"  style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ; color: rgb(125, 128, 66);" data-toggle="collapse" href="#collapseOne">Damascus</p>
+                              </div>
+                              <div id="collapseOne" class="collapse  shadow-lg" data-parent="#accordion">
+                                    <div class="card-body  ">One of the world’s oldest continuously inhabited cities, famous for the Umayyad Mosque, Al-Hamidiyah Souq, and ancient alleys of the Old City.</div>
+                                    
+                              </div>
+                        </div>
+                        <div class="card">
+                              <div class="card-header  shadow-lg">
+                                    <p class="collapsed card-link  fs-3"  style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ; color: rgb(125, 128, 66);" data-toggle="collapse" href="#collapseTwo">Aleppo </p>
+                              </div>
+                              <div id="collapseTwo" class="collapse" data-parent="#accordion">
+                              <div class="card-body"> Known for the Aleppo Citadel, historic bazaars, and traditional architecture.</div>
+                              </div>
+                        </div>
+                        <div class="card">
+                              <div class="card-header shadow-lg">
+                                    <p class="collapsed card-link  fs-3"  style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ; color: rgb(125, 128, 66);" data-toggle="collapse" href="#collapseThree">Palmyra </p>
+                              </div>
+                              <div id="collapseThree" class="collapse" data-parent="#accordion">
+                                    <div class="card-body"> An ancient desert city with stunning Roman ruins, including the Temple of Bel and monumental colonnades.    </div>
+                              </div>
+                        </div>
+                  </div>
+            </section>
+            <!-- /////////////////////////////////////////////// -->
+            <hr class="bg-dark">
+            <section>
+                  <div class="translate  rounded  text-center">  
+                        <h4 class="pt-4 text-light fs-2">Translate From Arabic To English</h4>
+                  </div>
+                  <div class="card  translate-card">
+                        <div class="card-body">
+                              <span class="card-text  fs-3">Write and translate.</span>
+                              <span class="fs-3" style="color:rgb(124, 116, 55);">Press Here</span>
+                              <button type="button" class="btn  d-block mt-2 btn-translate"  data-bs-toggle="tooltip " data-placement="right" title="Copy to Clipboard" data-toggle="modal" data-target="#myModal2" >Primary</button>
+                              <textarea class="form-control  mt-4" placeholder="translate:" rows="5" id="comment"></textarea>
+                        </div>
+                  </div>
+                  <hr class="bg-dark">
+                  <div class="translate  rounded  text-center"> 
+                         <h4 class="pt-4 text-light fs-2">Translate From Arabic To Frensh</h4>
+                  </div>
+                  <div class="card  translate-card">
+                        <div class="card-body ">
+                              <span class="card-text  fs-3">Write and translate.</span>
+                              <span class="fs-3" style="color:rgb(124, 116, 55);">Press Here</span>
+                              <button type="button" class="btn  d-block  mt-2 btn-translate"  data-bs-toggle="tooltip " data-placement="right" title="Copy to Clipboard" data-toggle="modal" data-target="#myModal2" >Primary</button>
+                              <textarea class="form-control  mt-4" placeholder="translate:" rows="5" id="comment"></textarea>
+                        </div>
+                  </div>
+                  <hr class="bg-dark">
+                  <div class="translate  rounded  text-center">  
+                        <h4 class="pt-4 text-light fs-2">Translate From Arabic To German</h4>
+                  </div>
+                  <div class="card  translate-card">
+                        <div class="card-body ">
+                              <span class="card-text fs-3">Write and translate.</span>
+                              <span class="fs-3" style="color:rgb(124, 116, 55);">Press Here</span>
+                              <button type="button" class="btn  d-block mt-2 btn-translate"  data-bs-toggle="tooltip " data-placement="right" title="Copy to Clipboard" data-toggle="modal" data-target="#myModal2" >Primary</button>
+                              <textarea class="form-control  mt-4" placeholder="translate:" rows="5" id="comment"></textarea>
+                        </div>
+                  </div>
+                    <div class="modal fade" id="myModal2">
+                        <div class="modal-dialog">
+                              <div class="modal-content">
+                                    <div class="modal-body">
+                                         <p>تم نسخ النص</p>
+                                          <button type="button" class="btn btn-danger float-right  " data-dismiss="modal">OK</button>
+                                    </div>
+                              </div>
+                        </div>
+                  </div>
+
+            </section>
+                  <hr class="bg-dark">
+                  <!-- ///////////////////////////////////////////////////////// -->
+                  <section>
+                        <div class="div-img"></div>
+                        <div   class="container-fluid w-100  rounded " style="background-color: rgb(162, 159, 92);">
+                              <h2 class="align-middle p-4 text-center text-light fs-1">Popular destinations in Syria</h2>
+                        </div>
+                  </section>
+                  <!-- ////////////////////////////////////////////////////////////// -->
+                  <section>
+                      <div class="container-fluid pt-5">
+                                   <div class="row justify-content-around pt-2  ">
+                                          <div class=" col-7 col-lg-3  border  shadow-lg mb-5 rounded mx-2  cities  h-50">
+                                                <img src="images/img8.jpg"  width="auto" class="mb-3  img-fluid">
+                                                <div class="d-flex justify-content-between"> 
+                                                      <div class="pl-4  py-4  fs-5  content" >
+                                                            <p>Damascus</p>
+                                                            <p>capital of Syria</p>
+                                                      </div>
+                                                      <button type="button" class="btn btn-warning d-inline mr-4 Know-btn text-light my-auto">Know More..</button>
+                                                </div>
+                                          </div>
+                                          <div class=" col-7 col-lg-3  border  shadow-lg mb-5 rounded mx-2  cities  h-50">
+                                                <img src="images/img7.jpg"  width="auto" class="mb-3  img-fluid">
+                                                <div class="d-flex justify-content-between"> 
+                                                      <div class="pl-4  py-4  fs-5  content  "  >
+                                                            <p> Aleppo </p>
+                                                            <p>Commercial capital</p>
+                                                      </div>
+                                                      <button type="button" class="btn btn-warning d-inline mr-4 Know-btn text-light my-auto">Know More..</button>
+                                                </div>
+                                          </div>
+                                          <div class=" col-7 col-lg-3  border  shadow-lg mb-5 rounded mx-2  cities  h-50">
+                                                <img src="images/img9b.jpg"  width="auto" class="mb-3  img-fluid">
+                                                <div class="d-flex justify-content-between"> 
+                                                      <div class="pl-4  py-4  fs-5  content" >
+                                                            <p>Daraa</p>
+                                                            <p>Bosra</p>
+                                                      </div>
+                                                      <button type="button" class="btn btn-warning d-inline mr-4 Know-btn text-light my-auto">Know More..</button>
+                                                </div>
+                                          </div>
+                                          <div class=" col-7 col-lg-3  border  shadow-lg mb-5 rounded mx-2  cities  h-50">
+                                                <img src="images/img10.jpg "  width="auto" class="mb-3  img-fluid">
+                                                <div class="d-flex justify-content-between"> 
+                                                      <div class="pl-4  py-4  fs-5  content" >
+                                                            <p> Homs</p>
+                                                            <p>The City of Palms</p>
+                                                      </div>
+                                                      <button type="button" class="btn btn-warning d-inline mr-4 Know-btn text-light my-auto">Know More..</button>
+                                                </div>
+                                          </div>
+                                          <div class=" col-7 col-lg-3  border  shadow-lg mb-5 rounded mx-2  cities  h-50">
+                                                <img src="images/img11a.jpg "  width="auto" class="mb-3  img-fluid">
+                                                <div class="d-flex justify-content-between"> 
+                                                      <div class="pl-4  py-4  fs-5  content" >
+                                                            <p> Latakia</p>
+                                                            <p>Mashqita</p>
+                                                      </div>
+                                                      <button type="button" class="btn btn-warning d-inline mr-4 Know-btn text-light my-auto">Know More..</button>
+                                                </div>
+                                          </div>
+                                          <div class=" col-7 col-lg-3  border  shadow-lg mb-5 rounded mx-2  cities  h-50">
+                                                <img src="images/img12b.jpg "  width="auto" class="mb-3  img-fluid" height="auto">
+                                                <div class="d-flex justify-content-between"> 
+                                                      <div class="pl-4  py-4  fs-5  content" >
+                                                            <p> Tartus</p>
+                                                            <p>Bahnin</p>
+                                                      </div>
+                                                      <button type="button" class="btn btn-warning d-inline mr-4 Know-btn text-light my-auto">Know More..</button>
+                                                </div>
+                                          </div>
+                                          <div class=" col-7 col-lg-3  border  shadow-lg mb-5 rounded mx-2  cities  h-50">
+                                                <img src="images/img13.jpg "  width="auto" class="mb-3  img-fluid">
+                                                <div class="d-flex justify-content-between"> 
+                                                      <div class="pl-4  py-4  fs-5  content" >
+                                                            <p>  Idlib</p>
+                                                            <p>The Green City</p>
+                                                      </div>
+                                                      <button type="button" class="btn btn-warning d-inline mr-4 Know-btn text-light my-auto">Know More..</button>
+                                                </div>
+                                          </div>
+                                          <div class=" col-7 col-lg-3  border  shadow-lg mb-5 rounded mx-2  cities  h-50">
+                                                <img src="images/img15.jpg "  width="auto" class="mb-3  img-fluid">
+                                                <div class="d-flex justify-content-between"> 
+                                                      <div class="pl-4  py-4  fs-5  content" >
+                                                            <p> Deir Al-Zor</p>
+                                                            <p>Euphrates River</p>
+                                                      </div>
+                                                      <button type="button" class="btn btn-warning d-inline mr-4 Know-btn text-light my-auto">Know More..</button>
+                                                </div>
+                                          </div>
+                                   </div>
+                            </div>
+                  </section>
+                  <!-- ///////////////////////////////////////////////////////// -->
+                  <section>
+                        <div class="div-img2"></div>
+                        <hr  class="bg-dark">
+                        <div   class="container-fluid w-100  rounded " style="background-color: rgb(162, 159, 92);">
+                              <h2 class="align-middle p-4 text-center text-light fs-1">THANKS FOR</h2>
+                        </div>
+                  </section>
+                  <!-- /////////////////////////////////////////////// -->
+                   <section>
+                        <div class="container-fluid pt-5">
+                              <div class="row justify-content-evenly pt-2 team-container ">
+                                   <div class=" col-7 col-lg-3 shadow-lg mb-5   team ">
+                                        <div class="overlay   d-flex flex-column justify-content-between pl-5"  style=" max-width: 110%;">
+                                             <div>
+                                                  <p class="pt-5 text-light  fs-5">All thanks and appreciation</p>     
+                                                  <span class="text-light"><i class="far fa-clock"></i>  October 15, 2023</span>
+                                             </div>
+                                             <div  class="pb-4" >
+                                                  <img src="images/img14.jpg" class="rounded-circle border" height="180px" width="130px">
+                                                  <div class="lh-1 text-light">
+                                                       <p>Eng mohammed </p>
+                                                       <p>Director of UI/UX</p>
+                                                  </div>
+                                             </div>
+                                        </div>
+                                   </div>
+                                   <div class=" col-7 col-lg-3 shadow-lg mb-5    team2 ">
+                                        <div class="overlay  d-flex flex-column justify-content-between pl-5"  style=" max-width: 110%;"  >
+                                            <div>
+                                                  <p class="pt-5 text-light  fs-5">All thanks and appreciation</p>     
+                                                  <span class="text-light"><i class="far fa-clock"></i>  October 15, 2023</span>
+                                             </div>
+                                             <div  class="pb-4" >
+                                                  <img src="images/img17.jpg" class="rounded-circle border" height="180px" width="130px">
+                                                  <div class="lh-1 text-light">
+                                                       <p>Eng Ahmed </p>
+                                                       <p>Designer</p>
+                                                  </div>
+                                            </div>
+                                      </div>
+                                   </div>
+                                   <div class=" col-7 col-lg-3 shadow-lg mb-5    team3">
+                                        <div class="overlay d-flex flex-column justify-content-between pl-5"  style=" max-width: 110%;"   >
+                                            <div>
+                                                  <p class="pt-5 text-light  fs-5">All thanks and appreciation</p>     
+                                                  <span class="text-light"><i class="far fa-clock"></i>  October 15, 2023</span>
+                                             </div>
+                                             <div  class="pb-4" >
+                                                  <img src="images/img18.jpg" class="rounded-circle border" height="180px" width="130px">
+                                                  <div class="lh-1 text-light">
+                                                       <p>Eng sara</p>
+                                                       <p>Director of UI/UX</p>
+                                                  </div>
+                                            </div>
+                                      </div>
+                                   </div>
+                              </div>
+                        </div>
+                    </section>
+                    <!-- /////////////////////////////////////////////////////////////// -->
+                    <hr  class="bg-dark">
+                    <section>
+                         <h2 class="text-center  text-uppercase pt-3">Syria News</h2>
+                         <div class="container  ">
+                              <div class="d-flex flex-column  news-item  py-5  ">
+                                    <div class=" row  shadow  bg-light text-dark rounded w-100 h-100 ">
+                                          <div class="col-12 col-lg-8  pt-4 pl-4 news-div  order-2 order-lg-1 my-auto">
+                                                <h3 class="text-capitalize fw-bold mt-2">Whispers of Jasmine</h3>
+                                                <p><i class="fas fa-bell"></i> July 17, 2025</p>
+                                                <div class="line  bg-info"></div>
+                                                <p class="podcast-title mt-3 mb-4">
+                                                      Old Damascus, the beating heart of the Levant, takes you on a journey through time along its narrow alleys, ancient markets, and jasmine-scented corners. 
+                                                      Here, civilizations blend and cultures meet, offering a unique experience among old stone houses, mosques, and walls that tell stories of thousands of years.
+                                                       Every step in Old Damascus gives you the feeling of walking through the pages of history, uncovering the secrets of this eternal city.
+                                                </p>
+                                                <div class="d-flex gap-2 flex-wrap pb-4">
+                                                      <button type="button" class="btn btn-secondary  news-btn"><i class="fas fa-tag"></i>Podcast</button>
+                                                      <button type="button" class="btn btn-secondary  news-btn"><i class="far fa-clock"></i>80 Mins</button>
+                                                      <button type="button" class="btn btn-secondary   news-btn text-info news-btn1"><i class="fas fa-play"></i>Play Episode</button>
+                                                </div>
+                                          </div>
+                                          <div class="imgm col-12 col-lg-4 p-0 news-img  order-1 order-lg-2 ">
+                                                <img src="images/img19a.jpg"  width="100%" class="img-fluid  clipped-img " >
+                                          </div>
+                                    </div>
+                              </div> 
+                              <div class="d-flex flex-column  news-item ">
+                                    <div class=" row  shadow  bg-light text-dark rounded w-100 h-100 ">
+                                          <div class="imgm col-12 col-lg-4 p-0 news-img   ">
+                                                <img src="images/img20.jpg"  width="100%" class="img-fluid  clipped-img2 ">
+                                          </div>
+                                          <div class="col-12 col-lg-8  pt-4 pl-5 news-div my-auto ">
+                                                <h3 class="text-capitalize fw-bold">Journey Inside Moses Cave</h3>
+                                                <p><i class="fas fa-bell"></i> July 22, 2025</p>
+                                                <div class="line  bg-success"></div>
+                                                <p class="podcast-title">
+                                                      The "Journey Inside Moses Cave" podcast takes you on an exciting adventure inside one of the oldest and most mysterious historic caves.
+                                                       Among ancient rocks and winding tunnels, you'll hear old tales and legends about the cave and its visitors throughout history.
+                                                       Each episode brings you closer to the cave’s details and hidden secrets, letting your imagination roam freely as the stories unfold.
+                                                </p>
+                                                <div class="d-flex gap-2 flex-wrap pb-4">
+                                                      <button type="button" class="btn btn-secondary  news-btn"><i class="fas fa-tag"></i>Podcast</button>
+                                                      <button type="button" class="btn btn-secondary  news-btn"><i class="far fa-clock"></i>40 Mins</button>
+                                                      <button type="button" class="btn btn-secondary  news-btn text-success news-btn2"><i class="fas fa-play"></i>Play Episode</button>
+                                                </div>
+                                          </div>
+                                          
+                                    </div>
+                              </div>  
+                              <div class="d-flex flex-column  news-item py-5 ">
+                                    <div class=" row  shadow  bg-light text-dark rounded w-100 h-100 ">
+                                          <div class="col-12 col-lg-8  pt-4 pl-4 news-div  order-2 order-lg-1 my-auto">
+                                                <h3 class="text-capitalize fw-bold">Exploring Dreikeesh</h3>
+                                                <p><i class="fas fa-bell"></i> July 17, 2025</p>
+                                                <div class="line bg-danger"></div>
+                                                <p class="podcast-title">
+                                                      The "Exploring Dreikeesh" podcast takes you on a journey full of natural beauty along the mountains and scenic coasts of Syria.
+                                                       You’ll hear stories about the city’s history and rich culture, discover the secrets of its streets and green landscapes, and each episode makes you feel like you’re walking through nature,
+                                                        enjoying moments of adventure and relaxation at the same time.
+                                                </p>
+                                                <div class="d-flex gap-2 flex-wrap pb-4">
+                                                      <button type="button" class="btn btn-secondary  news-btn"><i class="fas fa-tag"></i>Podcast</button>
+                                                      <button type="button" class="btn btn-secondary  news-btn"><i class="far fa-clock"></i>60 Mine</button>
+                                                      <button type="button" class="btn btn-secondary  news-btn text-danger news-btn3"><i class="fas fa-play"></i>Play Episode</button>
+                                                </div>
+                                          </div>
+                                          <div class="imgm col-12 col-lg-4 p-0 news-img  order-1 order-lg-2 ">
+                                                <img src="images/img21a.jpg"  width="100%" class="img-fluid  clipped-img ">
+                                          </div>
+                                    </div>
+                              </div>  
+                              <div class="d-flex flex-column  news-item  ">
+                                    <div class=" row  shadow  bg-light text-dark  w-100 h-100 ">
+                                          <div class="imgm col-12 col-lg-4 p-0 news-img   ">
+                                                <img src="images/img22.jpg"  width="100%" class="img-fluid  clipped-img2  ">
+                                          </div>
+                                          <div class="col-12 col-lg-8  pt-4 pl-5 news-div  ">
+                                                <h3 class="text-capitalize fw-bold">Secrets of Ancient Palmyra</h3>
+                                                <p><i class="fas fa-bell"></i> July 17, 2025</p>
+                                                <div class="line  bg-warning "></div>
+                                                <p class="podcast-title">
+                                                      The "Secrets of Ancient Palmyra" podcast takes you on a journey through time to explore one of the greatest historical cities in the world.
+                                                       Among Roman columns, ancient temples, and the grand amphitheater, you'll hear stories about the civilizations that lived here, legends surrounding the city, and historical events that shaped its face over centuries. 
+                                                      Each episode makes you feel like you're walking through the ruins of Palmyra, uncovering its hidden secrets firsthand.
+                                                </p>
+                                                <div class="d-flex gap-2 flex-wrap pb-4">
+                                                      <button type="button" class="btn btn-secondary  news-btn"><i class="fas fa-tag"></i>Podcast</button>
+                                                      <button type="button" class="btn btn-secondary  news-btn"><i class="far fa-clock"></i>70 Mine</button>
+                                                      <button type="button" class="btn btn-secondary  news-btn text-warning news-btn4"><i class="fas fa-play"></i>Play Episode</button>
+                                                </div>
+                                          </div>
+                                          
+                                    </div>
+                              </div>          
+                        </div>
+                  </section>
+                  <!-- ////////////////////////////////////////////////////////////////////////////// -->
+                  <section>
+                        <h2 class="text-center  text-uppercase pt-5">JOIN US</h2>
+                      <div class="container">
+                              <div class="card-group   row justify-content-between">
+                                    <div class="col-12 col-lg-2  border  shadow-lg bg-body my-3 mx-2 h-25  rounded    news-box">
+                                          <div class="card-body text-center ">
+                                                 <p  class="text-center text-capitalize fw-bold  pt-2">Subscribe Now</p> 
+                                                <img src="images/90d9a80a2e64845338596cf20d001aef.png" width="130px" height="120px">
+                                                <p class="text-center text-capitalize fw-bold ">Go to link  </p>
+                                          </div>
+                                    </div>
+                                    <div class="col-12 col-lg-2  border  shadow-lg bg-body my-3 mx-2 h-25  rounded    news-box">
+                                          <div class="card-body text-center">
+                                                 <p  class="text-center text-capitalize fw-bold  pt-2">Follow</p> 
+                                                 <img src="images/220f550149388f235d3e70a74101293a.png" width="130px" height="120px">
+                                                <p class="text-center text-capitalize fw-bold ">Go to link  </p>
+                                          </div>
+                                    </div>
+                                    <div class="col-12 col-lg-2  border  shadow-lg bg-body my-3 mx-2 h-25  rounded    news-box">
+                                          <div class="card-body text-center">
+                                                 <p  class="text-center text-capitalize fw-bold  pt-2">Link the page</p> 
+                                                <img src="images/f10b3e5681f2edda4b8f945179d38860.png" width="130px" height="120px">
+                                                <p class="text-center text-capitalize fw-bold ">Go to link  </p>
+                                          </div>
+                                    </div>
+                                    <div class="col-12 col-lg-2  border  shadow-lg bg-body my-3 mx-2 h-25  rounded    news-box">
+                                          <div class="card-body text-center">
+                                                 <p  class="text-center text-capitalize fw-bold  pt-2">Watch vidios </p> 
+                                                <img src="images/b858f01085cdb73a4ba1c66a71b8660a.png" width="130px" height="120px">
+                                                <p class="text-center text-capitalize fw-bold ">Go to link  </p>
+                                          </div>
+                                    </div>
+                              </div>
+                        </div>
+                  </section>
+                  <!-- /////////////////////////////////////////////////////////////////// -->
+                   <footer>
+                        <div class="container-fluid mt-5  text-center mx-auto" style="background-color: rgb(143, 139, 105);">
+                              <div class="row">
+                                    <div class="col-12  col-lg-4  pl-3" >
+                                          <div class="top-line bg-dark mt-2 "></div>
+                                          <div style="height: 100px ;" class="pt-2" >
+                                                <img src="images/img1.jpg "class=" rounded-circle me-3 ml-5   shadow-lg" alt="logo"  width="80px"  height="80px">  
+                                                <p class="d-inline align-middle  fs-3 text-light    text-capitalize">good company</p>  
+                                          </div>      
+                                          <div class="top-line bg-dark"></div>   
+                                          <div >  
+                                                <a href="#" class="  link text-light d-block  text-decoration-none text-center m-4">Tel:000-000-000</a>      
+                                                <a href="#" class="  link text-light d-block  text-decoration-none text-center m-4">Adress: Syria</a>    
+                                                <a href="#" class="  link text-light d-block  text-decoration-none text-center m-4">Fax : 000-000-000</a>      
+                                          </div>                                       
+                                    </div>
+                                    <div class="col-12  col-lg-4 pl-3" >
+                                          <div class="top-line bg-dark mt-2 "></div>
+                                          <div style="height: 100px ;" class="pt-2" >
+                                                <img src="images/img1.jpg" class=" rounded-circle me-3 ml-5   shadow-lg" alt="logo"  width="80px"  height="80px" >  
+                                                <p class="d-inline align-middle  fs-3 text-light   text-capitalize">Important links</p>  
+                                          </div>      
+                                          <div class="top-line bg-dark"></div>   
+                                          <div >  
+                                                <a href="#" class="  link text-dark text-decoration-none     d-block  text-center m-4">Visit us</a>      
+                                                <a href="#" class="  link text-dark text-decoration-none     d-block  text-center m-4">Take alook</a>    
+                                                <a href="#" class="  link text-dark text-decoration-none     d-block  text-center m-4">your health is more Important</a>      
+                                          </div>                                       
+                                    </div>
+                                    <div class="col-12  col-lg-4 pl-3" >
+                                          <div class="top-line bg-dark mt-2 "></div>
+                                          <div style="height: 100px ;" class="pt-2" >
+                                                <img src="images/img1.jpg" class=" rounded-circle me-3 ml-5   shadow-lg" alt="logo"  width="80px"  height="80px" >  
+                                                <p class="d-inline align-middle  fs-3 text-light   text-capitalize">Vision</p>  
+                                          </div>      
+                                          <div class="top-line bg-dark"></div>   
+                                          <div >  
+                                                <a href="#" class="  link text-light d-block  text-decoration-none text-center m-4">Serveices for all/a>      
+                                                <a href="#" class="  link text-light d-block  text-decoration-none text-center m-4">Provide best Serveices</a>    
+                                                <a href="#" class="  link text-light d-block  text-decoration-none text-center m-4">you will be better than before</a>      
+                                          </div>                                       
+                                    </div>
+                              </div>
+                              <hr  class="bg-dark">
+                              <div  style="height: 60px;">
+                                    <p class="text-uppercase text-center">copyright <i class="fas fa-copyright"></i> 2025 shimaahussien el said. good company, all rights</p>
+                                    <hr  class="bg-dark ">
+                              </div>
+                        </div>
+                  </footer>
+                  
+
+            <script src="js/js/bootstrap.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+            
+
+      </body>
+
+</html>
